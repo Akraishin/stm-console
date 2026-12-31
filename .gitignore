@@ -1,0 +1,15 @@
+# Build output
+/Debug/
+/Release/
+/build/
+
+# Files specific to one computer
+*.launch
+.settings/*
+!.settings/org.eclipse.core.resources.prefs
+.metadata/
+hs_err_pid*.log
+
+# Course materials and the original archive, not part of the project
+/*.pdf
+/*.zip
